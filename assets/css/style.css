@@ -463,6 +463,14 @@ strong {
   padding: var(--padding-card);
 }
 
+.section--dark .card {
+  color: var(--color-charcoal);
+}
+
+.section--dark .card h3 {
+  color: var(--color-charcoal);
+}
+
 .card h3 {
   margin-bottom: 8px;
 }
